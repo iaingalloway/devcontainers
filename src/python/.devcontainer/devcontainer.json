@@ -8,7 +8,7 @@
   },
   "image": "ghcr.io/iaingalloway/devcontainers/base:${localEnv:BASE_IMAGE_TAG:local}",
   "features": {
-    "ghcr.io/devcontainers/features/python:1.8.0": {
+    "ghcr.io/devcontainers/features/python:1.8.1": {
       "version": "3.14.7"
     }
   }
