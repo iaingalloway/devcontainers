@@ -26,6 +26,9 @@
     "ghcr.io/eitsupi/devcontainer-features/jq-likes:2.1.1": {
       "jqVersion": "1.8.2"
     },
+    "ghcr.io/devcontainers-extra/features/ripgrep:1.0.15": {
+      "version": "16.0.0"
+    },
     "ghcr.io/devcontainers-extra/features/starship:1.0.10": {
       "version": "1.27.0"
     },

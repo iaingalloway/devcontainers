@@ -58,6 +58,7 @@ The devcontainers in this repo have the following features:
 - [Kubectl](https://kubernetes.io/docs/reference/kubectl/kubectl/)
 - [Helm](https://helm.sh/)
 - [jq](https://jqlang.org/) for working with JSON on the command line
+- [ripgrep](https://github.com/BurntSushi/ripgrep) (`rg`) for searching file contents
 - [Starship](https://starship.rs/) prompt
 - [Chezmoi](https://www.chezmoi.io/) to import and manage dotfiles
 - [just](https://github.com/casey/just) for running tasks
